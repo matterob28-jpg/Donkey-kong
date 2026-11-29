@@ -66,7 +66,7 @@ boardgame*.py        board game helpers       ┘ (Michele Tomaiuolo, GPL)
 donkey-kong*.png     sprites and background
 ```
 
-## Authors
+## Author
 
 - **Matteo Robustelli**
-- **Filippo Miccichè**
+
